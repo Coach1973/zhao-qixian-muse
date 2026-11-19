@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>寫寫文字｜趙啟弦——把每一天寫下來，再把它說出口</title>
+<meta name="description" content="趙啟弦（寫寫）：2022/1/1 開始日更寫作，2024/9/1 開播 Podcast《寫寫跟你說》，不到兩年突破 1000 集。閱讀心得、生活隨筆與聲音創作。">
+<meta property="og:title" content="寫寫文字｜趙啟弦">
+<meta property="og:description" content="一天一篇，一集一集。從文字走到聲音的創作者。">
+<meta property="og:image" content="images/R-05.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --paper:#f5efe2;--paper2:#ece3cf;--ink:#1d2730;--ink2:#3b4651;--red:#c4472d;--red-l:#e9b6a8;
+  --blue:#25496b;--blue-l:#b8cadb;--gold:#b8892f;--line:#d9c9a8;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-size:20px;line-height:1.85;color:var(--ink);background:var(--paper);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p,li,figcaption{text-wrap:pretty;word-break:normal;overflow-wrap:anywhere}
+h1,h2,h3{font-family:var(--serif);line-height:1.3;text-wrap:balance}
+.nb{white-space:nowrap}
+.wrap{width:min(1180px,100% - 48px);margin:0 auto}
+section{padding:110px 0;position:relative}
+.kicker{font-size:20px;letter-spacing:.2em;color:var(--red);font-weight:700;display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.kicker::before{content:"";width:28px;height:28px;border:2px solid var(--red);display:inline-block;flex:none;background:linear-gradient(var(--red),var(--red)) center/2px 100% no-repeat,linear-gradient(var(--red),var(--red)) center/100% 2px no-repeat;opacity:.55}
+h2{font-size:clamp(34px,4.4vw,56px);margin-bottom:22px}
+.lead{font-size:clamp(20px,1.6vw,23px);color:var(--ink2);max-width:780px}
+.tag-ill{position:absolute;right:12px;bottom:12px;background:rgba(29,39,48,.72);color:#fff;font-size:20px;padding:2px 12px;border-radius:4px;line-height:1.6}
+/* gaozhi background */
+.grid-bg{background-color:var(--paper);background-image:linear-gradient(rgba(196,71,45,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(196,71,45,.13) 1px,transparent 1px);background-size:44px 44px}
+/* nav */
+.topnav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(245,239,226,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);transform:translateY(-100%);transition:transform .35s}
+.topnav.show{transform:none}
+.topnav .wrap{display:flex;align-items:center;gap:22px;height:64px}
+.brand{font-family:var(--serif);font-weight:900;font-size:24px;white-space:nowrap;text-decoration:none}
+.brand b{color:var(--red)}
+.navlinks{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+.navlinks::-webkit-scrollbar{display:none}
+.navlinks{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 14px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,transparent 0,#000 14px,#000 calc(100% - 24px),transparent);padding:0 14px}
+.navlinks a{font-size:20px;text-decoration:none;padding:6px 12px;border-radius:999px;white-space:nowrap;color:var(--ink2)}
+.navlinks a.on{background:var(--ink);color:var(--paper)}
+/* hero */
+.hero{min-height:100svh;padding:0;display:flex;align-items:stretch;overflow:hidden;background:var(--ink)}
+.hero-bg{position:absolute;inset:0;clip-path:inset(14% 18% round 18px);transition:clip-path 1.6s cubic-bezier(.2,.7,.1,1)}
+.hero.go .hero-bg{clip-path:inset(0 0 round 0)}
+.hero-bg img{width:100%;height:100%;object-fit:cover;filter:brightness(.42) saturate(.9)}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr .9fr;gap:56px;align-items:center;padding:120px 0 90px;color:#fbf6ea}
+.hero h1{font-size:clamp(46px,6.6vw,96px);font-weight:900;letter-spacing:.02em;margin:10px 0 18px}
+.hero h1 .r{color:#f0a48f}
+.hero .sub{font-size:clamp(21px,1.8vw,26px);color:#e8dfcc;max-width:640px}
+.hero .who{font-size:20px;letter-spacing:.18em;color:#f0a48f;font-weight:700}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-size:20px;font-weight:700;text-decoration:none;padding:12px 26px;border-radius:999px;border:2px solid currentColor;transition:.25s;cursor:pointer;background:none;font-family:inherit;color:inherit}
+.btn.fill{background:var(--red);border-color:var(--red);color:#fff}
+.btn:hover{transform:translateY(-2px)}
+.portrait{position:relative;justify-self:center;width:min(380px,100%)}
+.portrait .frame{position:relative;aspect-ratio:380/530;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45);outline:10px solid #fbf6ea;outline-offset:0}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.portrait .stamp{position:absolute;left:-26px;bottom:34px;background:var(--red);color:#fff;font-family:var(--serif);font-weight:900;font-size:22px;writing-mode:vertical-rl;padding:16px 10px;border-radius:6px;letter-spacing:.2em;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.portrait figcaption{font-size:20px;color:#d8cfbd;margin-top:22px;text-align:center}
+.wave{display:flex;align-items:center;gap:4px;height:46px;margin-top:30px}
+.wave i{display:block;width:5px;background:#f0a48f;border-radius:3px;animation:wv 1.2s ease-in-out infinite;opacity:.85}
+@keyframes wv{0%,100%{height:20%}50%{height:100%}}
+/* marquee */
+.marq{background:var(--red);color:#fff;overflow:hidden;padding:14px 0;font-family:var(--serif);font-weight:700;font-size:22px}
+.marq-track{display:flex;width:max-content;animation:mq 38s linear infinite}
+.marq-track span{white-space:nowrap;padding:0 28px;display:inline-flex;align-items:center;gap:28px}
+.marq-track span::after{content:"";width:12px;height:12px;border:2px solid #fff;display:inline-block}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:2px solid var(--ink);background:#fffaf0;margin-top:46px}
+.stat{padding:30px 24px;border-right:2px solid var(--ink);position:relative}
+.stat:last-child{border-right:0}
+.stat .n{font-family:var(--serif);font-weight:900;font-size:clamp(44px,4.6vw,64px);line-height:1.1;color:var(--red);font-variant-numeric:tabular-nums}
+.stat .n small{font-size:24px;color:var(--ink);margin-left:4px}
+.stat .l{font-size:20px;color:var(--ink2);margin-top:8px}
+.stat .src{font-size:20px;color:#8a7a5c;margin-top:6px}
+/* daily calendar */
+.cal-wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;margin-top:40px}
+.cal{background:#fffaf0;border:2px solid var(--ink);padding:26px 22px 20px;position:relative}
+.cal-row{display:grid;grid-template-columns:70px repeat(12,1fr);gap:5px;align-items:center;margin-bottom:5px}
+.cal-row .y{font-family:var(--serif);font-weight:700;font-size:20px}
+.cal-head{display:grid;grid-template-columns:70px repeat(12,1fr);gap:5px;margin-bottom:8px}
+.cal-head span{font-size:20px;text-align:center;color:#8a7a5c;line-height:1}
+.cell{aspect-ratio:1;border:1.5px solid var(--red-l);background:transparent;cursor:pointer;position:relative;padding:0;transition:transform .2s}
+.cell.a{background:var(--red);border-color:var(--red)}
+.cell.b{background:var(--blue);border-color:var(--blue)}
+.cell.gap{border-style:dashed}
+.cell.fut{opacity:.35;cursor:default}
+.cell:hover:not(.fut),.cell.sel{transform:scale(1.25);z-index:2;box-shadow:0 0 0 3px #fffaf0,0 0 0 5px var(--ink)}
+.cal-legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px;font-size:20px}
+.cal-legend i{display:inline-block;width:20px;height:20px;vertical-align:-3px;margin-right:6px}
+.cal-tip{margin-top:14px;min-height:72px;font-size:20px;background:var(--paper2);padding:12px 16px;border-left:5px solid var(--red)}
+.runs{display:grid;gap:22px}
+.run{border:2px solid var(--ink);background:#fffaf0;padding:24px 26px;position:relative}
+.run h3{font-size:28px;margin-bottom:6px}
+.run .d{font-family:var(--serif);font-size:22px;color:var(--red);font-weight:700}
+.run.b .d{color:var(--blue)}
+.run p{font-size:20px;color:var(--ink2)}
+.img-card{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:3/2;background:var(--paper2)}
+.img-card img{width:100%;height:100%;object-fit:cover}
+/* podcast */
+.pod{background:var(--ink);color:#f3ecdc}
+.pod .kicker{color:#f0a48f}.pod .kicker::before{border-color:#f0a48f}
+.pod .lead{color:#cfc6b3}
+.pod-top{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.ep-big{font-family:var(--serif);font-weight:900;font-size:clamp(80px,11vw,160px);line-height:1;color:#f0a48f;font-variant-numeric:tabular-nums}
+.ep-big small{font-size:30px;color:#f3ecdc;margin-left:8px}
+.ep-note{font-size:20px;color:#a99f8b;margin-top:8px}
+.track{position:relative;margin-top:70px;padding:0 0 10px}
+.bars{display:flex;align-items:flex-end;gap:3px;height:120px}
+.bars i{flex:1;background:#3d5166;border-radius:2px 2px 0 0;transition:background .3s}
+.bars i.lit{background:#f0a48f}
+.marks{position:relative;height:0}
+.mk{position:absolute;bottom:0;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;cursor:pointer;background:none;border:0;color:#f3ecdc;font-family:inherit}
+.mk .pin{width:18px;height:18px;border-radius:50%;background:#f3ecdc;border:4px solid var(--ink);box-shadow:0 0 0 2px #f3ecdc;margin-bottom:-9px;transition:.2s}
+.mk:hover .pin,.mk.on .pin{background:#f0a48f;box-shadow:0 0 0 2px #f0a48f;transform:scale(1.3)}
+.axis{display:flex;justify-content:space-between;font-size:20px;color:#a99f8b;margin-top:20px}
+.ep-cards{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:40px}
+.ep{background:#26323d;border:2px solid #3d5166;border-radius:10px;padding:18px 18px;cursor:pointer;transition:.25s;text-align:left;color:inherit;font-family:inherit}
+.ep .no{font-family:var(--serif);font-weight:900;font-size:30px;color:#f0a48f;line-height:1.2}
+.ep .dt{font-size:20px;color:#a99f8b}
+.ep p{font-size:20px;line-height:1.6;margin-top:6px}
+.ep.on,.ep:hover{border-color:#f0a48f;background:#2f3e4c;transform:translateY(-4px)}
+.kit{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
+.kit div{border:2px dashed #5b6f82;border-radius:12px;padding:22px;text-align:center}
+.kit b{display:block;font-family:var(--serif);font-size:30px;color:#f0a48f}
+.kit span{font-size:20px;color:#cfc6b3}
+.pod .img-card{background:#26323d}
+/* books */
+.shelf-ctrl{display:flex;flex-wrap:wrap;gap:10px;margin:34px 0 18px;align-items:center}
+.chip{font-size:20px;padding:6px 16px;border-radius:999px;border:2px solid var(--ink);background:transparent;cursor:pointer;font-family:inherit;color:var(--ink)}
+.chip.on{background:var(--ink);color:var(--paper)}
+.share{margin-left:auto}
+.shelf{display:flex;flex-wrap:wrap;gap:8px 6px;padding:26px 22px 0;background:#fffaf0;border:2px solid var(--ink);min-height:300px;align-content:flex-start;position:relative}
+.spine{height:260px;width:58px;border-radius:4px 4px 2px 2px;writing-mode:vertical-rl;font-family:var(--serif);font-weight:700;font-size:20px;line-height:1.15;display:flex;align-items:center;justify-content:flex-start;padding:14px 0;color:#fff;position:relative;transition:transform .25s,opacity .3s;cursor:default;overflow:hidden;letter-spacing:.04em;border-bottom:8px solid rgba(0,0,0,.25)}
+.spine:hover{transform:translateY(-14px)}
+.spine.hide,.spine.fold{display:none}
+.shelf-base{height:22px;background:var(--ink);margin:0 -22px;width:calc(100% + 44px);flex-basis:calc(100% + 44px)}
+.shelf-note{font-size:20px;color:#8a7a5c;margin-top:12px}
+.count-line{font-size:20px;color:var(--ink2)}
+.count-line b{font-family:var(--serif);color:var(--red);font-size:28px}
+.recent{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.recent a{display:block;text-decoration:none;background:#fffaf0;border:2px solid var(--ink);padding:20px 22px;transition:.25s;position:relative}
+.recent a:hover{transform:translateY(-4px);box-shadow:6px 6px 0 var(--red)}
+.recent .dt{font-size:20px;color:var(--red);font-weight:700}
+.recent h3{font-size:22px;line-height:1.5;margin-top:4px}
+/* talks */
+.talk-top{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.ph{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:4/3;background:var(--paper2);box-shadow:0 18px 40px rgba(29,39,48,.18)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph figcaption,.cap{font-size:20px;color:#8a7a5c;margin-top:10px}
+.quote{font-family:var(--serif);font-size:clamp(24px,2.4vw,32px);font-weight:700;line-height:1.6;border-left:6px solid var(--red);padding:6px 0 6px 24px;margin:26px 0 8px}
+.quote-src{font-size:20px;color:#8a7a5c;padding-left:30px}
+.stops{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:50px}
+.stop{background:#fffaf0;border:2px solid var(--ink);padding:20px;position:relative;transition:.25s}
+.stop:hover{transform:translateY(-4px);box-shadow:6px 6px 0 var(--blue)}
+.stop .m{font-family:var(--serif);font-weight:900;font-size:34px;color:var(--blue);line-height:1}
+.stop .m small{font-size:20px;margin-left:4px;color:var(--ink2)}
+.stop .city{display:inline-block;font-size:20px;background:var(--ink);color:var(--paper);padding:0 10px;border-radius:4px;margin:10px 0 6px}
+.stop p{font-size:20px;line-height:1.55}
+.stop.hl{background:var(--red);color:#fff;border-color:var(--red)}
+.stop.hl .m,.stop.hl .m small{color:#fff}
+.stop.hl .city{background:#fff;color:var(--red)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+@media (max-width:560px){.duo{grid-template-columns:1fr}}
+/* short video */
+.sv{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.sv ul{list-style:none;margin-top:20px;display:grid;gap:14px}
+.sv li{background:#fffaf0;border:2px solid var(--ink);padding:14px 18px;font-size:20px}
+.sv li b{color:var(--red);font-family:var(--serif)}
+/* media */
+.media{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.md{display:flex;flex-direction:column;background:#fffaf0;border:2px solid var(--ink);padding:20px;text-decoration:none;transition:.25s;min-height:220px}
+.md:hover{transform:translateY(-4px);box-shadow:6px 6px 0 var(--red)}
+.md .src{font-size:20px;font-weight:700;color:var(--red)}
+.md h3{font-size:22px;line-height:1.5;margin:6px 0 10px;flex:1}
+.md .dt{font-size:20px;color:#8a7a5c}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.gal figure{margin:0}
+.gal .ph{aspect-ratio:1}
+/* platforms */
+.plat{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.pl{display:flex;flex-direction:column;gap:4px;padding:22px;border:2px solid var(--ink);background:#fffaf0;text-decoration:none;transition:.25s}
+.pl:hover{background:var(--ink);color:var(--paper)}
+.pl b{font-family:var(--serif);font-size:26px}
+.pl span{font-size:20px;opacity:.8}
+/* closing */
+.closing{position:relative;color:#fff;text-align:center;padding:150px 0;overflow:hidden}
+.closing img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.5)}
+.closing .wrap{position:relative;z-index:2}
+.closing h2{font-size:clamp(36px,5vw,64px)}
+.closing p{font-size:clamp(20px,1.8vw,24px);max-width:720px;margin:0 auto}
+footer{background:var(--ink);color:#bdb3a0;padding:40px 0;font-size:20px}
+footer p{margin-bottom:6px}
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.1,1)}
+.rv.in{opacity:1;transform:none}
+.toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%) translateY(20px);opacity:0;visibility:hidden;background:var(--ink);color:var(--paper);font-size:20px;padding:12px 24px;border-radius:999px;z-index:80;transition:.35s}
+.toast.show{transform:translateX(-50%);opacity:1;visibility:visible}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hero-bg{clip-path:none}.marq-track,.wave i{animation:none}}
+/* responsive */
+@media (max-width:1100px){.ep-cards{grid-template-columns:repeat(3,1fr)}.ep-cards .ep:nth-child(n+4){}}
+@media (max-width:900px){
+  section{padding:80px 0}
+  .hero-in,.cal-wrap,.pod-top,.talk-top,.sv{grid-template-columns:1fr;gap:40px}
+  .hero-in{padding:110px 0 70px}
+  .portrait{width:min(250px,66%);order:-1;justify-self:start;margin-left:26px}
+  .portrait .frame{outline-width:6px}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:2px solid var(--ink)}
+  .stops,.media,.plat,.gal{grid-template-columns:1fr 1fr}
+  .recent{grid-template-columns:1fr}
+  .ep-cards{grid-template-columns:1fr 1fr}
+  .kit{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .wrap{width:calc(100% - 32px)}
+  .stats{grid-template-columns:1fr}
+  .stat{border-right:0!important;border-bottom:2px solid var(--ink)}.stat:last-child{border-bottom:0}
+  .cal{padding:18px 12px}
+  .cal-row,.cal-head{grid-template-columns:52px repeat(12,1fr);gap:3px}
+  .cal-head span{font-size:20px;visibility:hidden;overflow:visible;white-space:nowrap}
+  .cal-head span:nth-child(2),.cal-head span:nth-child(7),.cal-head span:nth-child(13){visibility:visible}
+  .media,.plat{grid-template-columns:1fr}
+  .stops{grid-template-columns:1fr 1fr;gap:10px}
+  .stop{padding:14px}
+  .ep-cards{grid-template-columns:1fr}
+  .spine{width:50px;height:200px!important}
+  .portrait figcaption{font-size:20px;margin-top:14px;text-align:left}
+  .share{margin-left:0}
+  .topnav .wrap{gap:10px}
+  .brand{font-size:22px}
+  .portrait .stamp{left:auto;right:-14px;bottom:auto;top:24px;font-size:20px;padding:12px 8px}
+  .md{min-height:0}
+}
+</style>
+</head>
+<body>
+
+<nav class="topnav" id="topnav"><div class="wrap">
+  <a class="brand" href="#top">寫寫<b>文字</b></a>
+  <div class="navlinks" id="navlinks">
+    <a href="#daily">日更</a><a href="#voice">聲音</a><a href="#books">書評</a><a href="#talks">走到台前</a><a href="#short">短影音</a><a href="#press">被訪問</a><a href="#photos">現場</a><a href="#links">平台</a>
+  </div>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="hero-bg"><img src="images/IMG-001.webp" alt="稿紙、鋼筆、麥克風與耳機（示意插畫）" width="1600" height="900" fetchpriority="high"></div>
+  <div class="wrap hero-in">
+    <div>
+      <div class="who rv">趙啟弦｜寫寫文字｜寫寫</div>
+      <h1 class="rv"><span class="nb">把每一天</span><br><span class="nb"><span class="r">寫下來</span>，</span><br><span class="nb">再把它<span class="r">說出口</span>。</span></h1>
+      <p class="sub rv">從 2022 年 1 月 1 日開始日更寫作，2024 年 9 月 1 日按下錄音鍵。閱讀心得、生活隨筆、聲音創作——一個字一個字，一集一集，累積成現在的寫寫。</p>
+      <div class="wave" aria-hidden="true" id="wave"></div>
+      <div class="hero-cta rv">
+        <a class="btn fill" href="https://podcasts.apple.com/us/podcast/%E5%AF%AB%E5%AF%AB%E8%B7%9F%E4%BD%A0%E8%AA%AA/id1878266941" target="_blank" rel="noopener">收聽《寫寫跟你說》</a>
+        <a class="btn" href="https://fuwrite.com/" target="_blank" rel="noopener">讀部落格</a>
+      </div>
+    </div>
+    <figure class="portrait rv">
+      <div class="frame"><img src="images/R-01.webp" alt="趙啟弦戴著耳機在麥克風前錄音" width="380" height="530"></div>
+      <div class="stamp">寫寫跟你說</div>
+      <figcaption>以來賓身分上《薇醺訪客室》錄音（YouTube 節目縮圖）</figcaption>
+    </figure>
+  </div>
+</header>
+
+<div class="marq" aria-hidden="true"><div class="marq-track" id="marq"></div></div>
+
+<main>
+<!-- intro + stats -->
+<section class="grid-bg" id="intro">
+  <div class="wrap">
+    <div class="kicker rv">關於寫寫</div>
+    <h2 class="rv">一個原本只想<span class="nb">「被出版社</span><span class="nb">邀約寫心得」</span>的人</h2>
+    <p class="lead rv">他自己說，剛開始經營自媒體時，能想像的巔峰就是收到出版社的讀書心得邀約。後來他做到了，而且一做就是上百本；再後來，他開了 Podcast，在不到兩年內錄超過一千集；2026 年，他第一次拿起麥克風走上台，從台北書展一路講到高雄、台中、台南。</p>
+    <div class="stats rv">
+      <div class="stat"><div class="n"><span data-count="1527">0</span><small>集</small></div><div class="l">《寫寫跟你說》最新一集編號</div><div class="src">Apple Podcasts，2026/11/19</div></div>
+      <div class="stat"><div class="n"><span data-count="2022">0</span><small>/1/1</small></div><div class="l">開始經營自媒體、第一次日更</div><div class="src">本人部落格自述</div></div>
+      <div class="stat"><div class="n"><span data-count="137">0</span><small>號</small></div><div class="l">2024 年出版社邀約書評回顧的編號</div><div class="src">部落格〈2024讀書心得邀約〉</div></div>
+      <div class="stat"><div class="n"><span data-count="8">0</span><small>場</small></div><div class="l">2026 年實體分享、說書與同樂會</div><div class="src">部落格〈不可思議的一年〉</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- daily -->
+<section id="daily">
+  <div class="wrap">
+    <div class="kicker rv">日更｜一格一個月</div>
+    <h2 class="rv">兩次日更，<span class="nb">寫滿一張稿紙</span></h2>
+    <p class="lead rv">每一格代表一個月。紅格是第一次日更，藍格是第二次日更。點一下任一格，看那段時間發生了什麼。</p>
+    <div class="cal-wrap">
+      <div class="rv">
+        <div class="cal" id="cal">
+          <div class="cal-head" id="calhead"></div>
+          <div id="calrows"></div>
+          <div class="cal-legend"><span><i style="background:var(--red)"></i>第一次日更</span><span><i style="background:var(--blue)"></i>第二次日更</span><span><i style="border:1.5px dashed var(--red-l)"></i>中間的停頓</span></div>
+          <div class="cal-tip" id="caltip">點選格子查看。</div>
+        </div>
+        <figure style="margin-top:24px"><div class="ph" style="aspect-ratio:1"><img src="images/R-03.webp" alt="趙啟弦在書架前讀書" width="569" height="569" loading="lazy"></div><figcaption class="cap">每天的文字，從每天的閱讀開始（本人部落格〈2024讀書心得邀約〉封面照片）</figcaption></figure>
+      </div>
+      <div class="runs">
+        <div class="run rv"><div class="d">2022/1/1 起・維持 2 年 11 個月</div><h3>第一次日更</h3><p>從 111 年 1 月 1 日開始經營自媒體，每天一篇，寫閱讀心得與生活觀察。2026 年 2 月台北書展時，朋友在文章裡記下他「已達成 1000 天日更」。</p></div>
+        <div class="run b rv"><div class="d">2025/1/1 起・持續中</div><h3>第二次日更</h3><p>新的一年重新開始，持續累積文字，也持續接到出版社的書評邀約；2026 年 11 月，部落格幾乎每一兩天就有一篇新的「寫寫讀書」。</p></div>
+        <div class="img-card rv"><img src="images/IMG-005.webp" alt="清晨書桌與劃掉日子的日曆（示意插畫）" width="1600" height="1067" loading="lazy"><span class="tag-ill">示意插畫</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- podcast -->
+<section class="pod" id="voice">
+  <div class="wrap">
+    <div class="pod-top">
+      <div>
+        <div class="kicker rv">聲音｜寫寫跟你說</div>
+        <h2 class="rv">沒有錄音室，<span class="nb">只有一張嘴、</span><span class="nb">一台筆電和網路</span></h2>
+        <p class="lead rv">2024 年 9 月 1 日開播。沒有企劃、不會剪輯，一開始每週三集說書，後來覺得無聊又吃力，改成訪談；用免費的視訊軟體在屏東錄。原本給自己的目標是 2026 年底做到 1000 集，結果 2026 年 7 月 16 日就提前達成。</p>
+      </div>
+      <div class="rv">
+        <div class="ep-big"><span data-count="1527">0</span><small>集</small></div>
+        <p class="ep-note">2026/11/19 Apple Podcasts 上的最新一集〈你不是懶惰，你只是把「第一步」想得太巨大了〉</p>
+      </div>
+    </div>
+    <div class="track rv" id="track">
+      <div class="bars" id="bars"></div>
+      <div class="marks" id="marks"></div>
+      <div class="axis"><span>EP1｜2024/9</span><span>EP1527｜2026/11</span></div>
+    </div>
+    <div class="ep-cards" id="epcards"></div>
+    <div class="kit">
+      <div class="rv"><b>一張嘴</b><span>想到什麼，說什麼</span></div>
+      <div class="rv"><b>一台筆電</b><span>一刀未剪，錄完就上傳</span></div>
+      <div class="rv"><b>網路</b><span>先用 Zoom，後改 Google Meet</span></div>
+    </div>
+    <div class="img-card rv" style="margin-top:40px;aspect-ratio:21/9"><img src="images/IMG-003.webp" alt="夜裡的筆電與簡單麥克風（示意插畫）" width="1600" height="1067" loading="lazy" style="object-position:center 60%"><span class="tag-ill">示意插畫</span></div>
+  </div>
+</section>
+
+<!-- books -->
+<section class="grid-bg" id="books">
+  <div class="wrap">
+    <div class="kicker rv">文字｜出版社邀約書評</div>
+    <h2 class="rv">一年，<span class="nb">一整面書牆</span></h2>
+    <p class="lead rv">2024 年底，他把一整年收到的出版社讀書心得邀約列成清單，編號一路排到 137。下面是清單中的一部分，可以依出版社篩選，每一本都在部落格和粉專各寫了一篇。</p>
+    <div class="img-card rv" style="margin-top:34px;aspect-ratio:21/8"><img src="images/IMG-002.webp" alt="貼滿標籤的書堆（示意插畫）" width="1600" height="1067" loading="lazy"><span class="tag-ill">示意插畫</span></div>
+    <div class="shelf-ctrl rv" id="chips"></div>
+    <div class="shelf rv" id="shelf"></div>
+    <div style="text-align:center"><button class="btn more" id="moreBooks" style="margin-top:16px;display:none">展開全部書背</button></div>
+    <p class="shelf-note"><span class="count-line">目前顯示 <b id="bcount">0</b> 本</span>｜書名與出版社取自本人部落格〈2024讀書心得邀約〉</p>
+    <h3 class="rv" style="font-size:30px;margin-top:60px">2026 年 11 月，他在寫什麼</h3>
+    <div class="recent">
+      <a class="rv" href="https://fuwrite.com/" target="_blank" rel="noopener"><div class="dt">2026/11/18</div><h3>別把快樂寄託在遙遠的未來，現在就對自己好一點</h3></a>
+      <a class="rv" href="https://fuwrite.com/" target="_blank" rel="noopener"><div class="dt">2026/11/16</div><h3>如果向宇宙下訂單就能實現，為什麼還要「先愛自己」？</h3></a>
+      <a class="rv" href="https://fuwrite.com/" target="_blank" rel="noopener"><div class="dt">2026/11/12</div><h3>拼盡全力，卻只夠讓自己不往下墜，看見現代男人的時代焦慮與特權</h3></a>
+    </div>
+  </div>
+</section>
+
+<!-- talks -->
+<section id="talks">
+  <div class="wrap">
+    <div class="talk-top">
+      <div>
+        <div class="kicker rv">走到台前｜2026</div>
+        <h2 class="rv"><span class="nb">曾經覺得拿麥克風</span><span class="nb">很恐怖的人</span></h2>
+        <p class="lead rv">Podcast 都在線上錄，他過去幾乎沒有公開演講的經驗，比起說話，更習慣坐在台下當聽眾。2026 年在朋友的邀約下，他走了八個場子，每一次都緊張到肚子痛、想逃跑，但沒有逃。</p>
+        <p class="quote rv">「人是真的會進步的，只要持續的做，就能換來成長的機會。」</p>
+        <p class="quote-src rv">——寫寫，〈寫寫隨筆：不可思議的一年〉</p>
+      </div>
+      <figure class="rv"><div class="ph"><img src="images/R-02.webp" alt="趙啟弦在時報本鋪拿著麥克風分享" width="1024" height="768" loading="lazy"></div><figcaption class="cap">2026 年 11 月，台北時報本鋪：講「從文字到聲音的旅程」（本人部落格照片）</figcaption></figure>
+    </div>
+    <div class="stops" id="stops"></div>
+    <div class="duo">
+      <div class="img-card rv"><img src="images/IMG-007.webp" alt="書展會場（示意插畫）" width="1600" height="1067" loading="lazy"><span class="tag-ill">示意插畫・書展</span></div>
+      <div class="img-card rv"><img src="images/IMG-004.webp" alt="書店講座空間（示意插畫）" width="1600" height="1067" loading="lazy"><span class="tag-ill">示意插畫・書店說書</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- short video -->
+<section class="grid-bg" id="short">
+  <div class="wrap sv">
+    <div class="img-card rv" style="aspect-ratio:4/3"><img src="images/IMG-006.webp" alt="腳架上的手機與黃色背景（示意插畫）" width="1600" height="1067" loading="lazy"><span class="tag-ill">示意插畫</span></div>
+    <div>
+      <div class="kicker rv">短影音｜重新開機</div>
+      <h2 class="rv">先拍出來<span class="nb">再說</span></h2>
+      <p class="lead rv">2026 年 10 月底，上完好友奧斯卡的短影音課，他想起四年前讀過的《五秒法則》，在心裡數「5、4、3、2、1」，直接按下錄影鍵。躺平兩年多的短影音，就這樣重新開始。</p>
+      <ul>
+        <li class="rv"><b>寫寫短講</b>：把短影音的內容放上 Podcast（第 1520–1525 集）</li>
+        <li class="rv"><b>AI 練習</b>：用 Gemini 把想像變成畫面（第 1420 集）</li>
+        <li class="rv"><b>迷因自介</b>：「無聊怎麼辦？就聽 Podcast，寫寫跟你說。」</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- press -->
+<section id="press">
+  <div class="wrap">
+    <div class="kicker rv">被訪問・被看見</div>
+    <h2 class="rv"><span class="nb">從訪問別人，</span><span class="nb">到被別人訪問</span></h2>
+    <div class="media" id="media"></div>
+  </div>
+</section>
+
+<!-- photos -->
+<section class="grid-bg" id="photos">
+  <div class="wrap">
+    <div class="kicker rv">現場</div>
+    <h2 class="rv">寫寫本人</h2>
+    <p class="lead rv">以下為本人部落格與節目公開的照片。</p>
+    <div class="gal" id="gal">
+      <figure class="rv"><div class="ph"><img src="images/R-02.webp" alt="時報本鋪分享現場" loading="lazy" width="1024" height="768"></div><figcaption class="cap">時報本鋪分享，2026/11</figcaption></figure>
+      <figure class="rv"><div class="ph"><img src="images/R-03.webp" alt="在書架前讀書" loading="lazy" width="569" height="569"></div><figcaption class="cap">在書架前讀書（〈2024讀書心得邀約〉封面）</figcaption></figure>
+      <figure class="rv"><div class="ph"><img src="images/R-05.webp" alt="《薇醺訪客室》節目縮圖" loading="lazy" width="1200" height="675" style="object-position:82% center"></div><figcaption class="cap">《薇醺訪客室》來賓</figcaption></figure>
+      <figure class="rv"><div class="ph"><img src="images/R-04.webp" alt="錄音室裡的寫寫" loading="lazy" width="255" height="255"></div><figcaption class="cap">錄音室（〈2024Podcast訪談〉封面）</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- links -->
+<section id="links">
+  <div class="wrap">
+    <div class="kicker rv">在這裡找到寫寫</div>
+    <h2 class="rv"><span class="nb">讀他、聽他、</span><span class="nb">跟他交個朋友</span></h2>
+    <div class="plat">
+      <a class="pl rv" href="https://fuwrite.com/" target="_blank" rel="noopener"><b>部落格</b><span>寫寫文字｜fuwrite.com</span></a>
+      <a class="pl rv" href="https://podcasts.apple.com/us/podcast/%E5%AF%AB%E5%AF%AB%E8%B7%9F%E4%BD%A0%E8%AA%AA/id1878266941" target="_blank" rel="noopener"><b>Apple Podcasts</b><span>寫寫跟你說</span></a>
+      <a class="pl rv" href="https://open.spotify.com/show/0YiBp3HlPnPRUJGCiWrxmj" target="_blank" rel="noopener"><b>Spotify</b><span>寫寫跟你說</span></a>
+      <a class="pl rv" href="https://www.facebook.com/SampsonChao" target="_blank" rel="noopener"><b>Facebook</b><span>寫寫文字 @SampsonChao</span></a>
+      <a class="pl rv" href="https://www.instagram.com/sampsonsodamay" target="_blank" rel="noopener"><b>Instagram</b><span>趙啟弦 @sampsonsodamay</span></a>
+      <a class="pl rv" href="https://www.threads.net/@sampsonsodamay" target="_blank" rel="noopener"><b>Threads</b><span>@sampsonsodamay</span></a>
+      <a class="pl rv" href="https://portaly.cc/sampson0911" target="_blank" rel="noopener"><b>YouTube</b><span>寫寫文字（經 Portaly 前往）</span></a>
+      <a class="pl rv" href="https://portaly.cc/sampson0911" target="_blank" rel="noopener"><b>Portaly</b><span>所有連結一頁看完</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <img src="images/IMG-008.webp" alt="南台灣清晨的稻田與耳機筆記本（示意插畫）" width="1600" height="900" loading="lazy">
+  <div class="wrap">
+    <h2 class="rv">一千集不是終點，<br><span class="nb">是新的起點。</span></h2>
+    <p class="rv">他在第 1000 集時這樣說。現在，第 1527 集已經上架，明天還會有新的一篇。</p>
+    <div class="hero-cta rv" style="justify-content:center"><button class="btn fill" id="shareTop">分享這一頁</button></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p>本頁資料整理自寫寫本人部落格、Podcast 節目頁與公開報導，資料時間至 2026/11/19。</p>
+  <p>標示「示意插畫」的圖片為 AI 生成情境圖，並非本人或實際現場。</p>
+</div></footer>
+<div class="toast" id="toast">已複製連結</div>
+
+<script>
+(function(){
+const $=s=>document.querySelector(s);
+// wave
+const wv=$('#wave');for(let i=0;i<34;i++){const e=document.createElement('i');e.style.animationDelay=(i*0.07%1.2)+'s';wv.appendChild(e)}
+// marquee
+const mt=['寫寫跟你說 1527 集','2022/1/1 第一次日更','2025/1/1 第二次日更','出版社邀約書評','台北國際書展・寫寫同樂會','從文字到聲音','一千集不是終點'];
+const mq=$('#marq');const half=mt.map(t=>`<span>${t}</span>`).join('');mq.innerHTML=half+half;
+// calendar
+const ch=$('#calhead');ch.innerHTML='<span></span>'+Array.from({length:12},(_,i)=>`<span>${i+1}</span>`).join('');
+const notes={
+ '2022-1':'111 年 1 月 1 日，開始經營自媒體，第一次日更的第一天。',
+ '2024-9':'9 月 1 日，《寫寫跟你說》第一集上線。日更的同時，開始錄 Podcast。',
+ '2024-11':'第一次日更的最後一個月（共 2 年 11 個月）。',
+ '2024-12':'兩次日更之間的停頓。12 月底整理出 2024 年出版社邀約書評清單。',
+ '2025-1':'1 月 1 日，第二次日更開始。',
+ '2025-9':'9 月 1 日，Podcast 第 500 集。',
+ '2026-2':'台北國際書展，天下雜誌出版社為他辦「寫寫同樂會」。',
+ '2026-4':'台南政大書城說書。',
+ '2026-7':'7 月 16 日，Podcast 提前達成 1000 集。',
+ '2026-9':'9 月 6 日，台南「繼續前進同樂會」；頻道生日月。',
+ '2026-11':'台北時報本鋪分享；Podcast 來到第 1527 集。'};
+let rows='';
+for(let y=2022;y<=2026;y++){rows+=`<div class="cal-row"><span class="y">${y}</span>`;for(let m=1;m<=12;m++){const k=y*12+m;let c='';
+ if(k>=2022*12+1&&k<=2024*12+11)c='a';else if(k===2024*12+12)c='gap';else if(k>=2025*12+1&&k<=2026*12+11)c='b';else c='fut';
+ rows+=`<button class="cell ${c}" data-k="${y}-${m}" aria-label="${y} 年 ${m} 月" ${c==='fut'?'disabled':''}></button>`}rows+='</div>'}
+$('#calrows').innerHTML=rows;
+const tip=$('#caltip');
+document.querySelectorAll('.cell:not(.fut)').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.cell.sel').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');const k=b.dataset.k;const [y,m]=k.split('-');const run=b.classList.contains('a')?'第一次日更':b.classList.contains('b')?'第二次日更':'停頓';tip.innerHTML=`<b>${y} 年 ${m} 月｜${run}</b><br>${notes[k]||'每天一篇，繼續寫。'}`}));
+// podcast
+const eps=[
+ {n:1,d:'2024/9/1',t:'開播。沒有企劃、沒有錄音室，每週三集說書。'},
+ {n:500,d:'2025/9/1',t:'滿一年，第 500 集。從說書轉為訪談為主。'},
+ {n:734,d:'',t:'第 728 集換錄音平台，第 734 集上架 Apple Podcasts，第 735 集加上片頭片尾。'},
+ {n:851,d:'',t:'終於接受自己「Podcaster」的身分。'},
+ {n:924,d:'',t:'學會把長訪談拆成分集。'},
+ {n:1000,d:'2026/7/16',t:'原訂年底的目標提前達成；那一集換由宗芸來訪問他。'},
+ {n:1200,d:'2026/9',t:'以來賓身分上《薇醺訪客室》，談「走過 1,200 集」。'},
+ {n:1420,d:'2026/10',t:'把想像變成畫面：用 Gemini 做短影音的意外收穫。'},
+ {n:1520,d:'2026/11',t:'「寫寫短講」系列：把短影音內容搬上 Podcast。'},
+ {n:1527,d:'2026/11/19',t:'你不是懶惰，你只是把「第一步」想得太巨大了。'}];
+const MAX=1527,NB=110;const bars=$('#bars');let bh='';for(let i=0;i<NB;i++){const h=25+Math.abs(Math.sin(i*1.7)*45+Math.sin(i*.37)*30);bh+=`<i style="height:${Math.min(100,h)}%"></i>`}bars.innerHTML=bh;
+const marks=$('#marks');const cards=$('#epcards');
+const shown=[0,1,5,6,9];
+marks.innerHTML=eps.map((e,i)=>shown.includes(i)?`<button class="mk" data-i="${i}" style="left:${Math.max(1,e.n/MAX*100)}%" aria-label="第 ${e.n} 集"><span class="pin"></span></button>`:'').join('');
+cards.innerHTML=shown.map(i=>{const e=eps[i];return `<button class="ep rv" data-i="${i}"><div class="no">EP${e.n}</div><div class="dt">${e.d}</div><p>${e.t}</p></button>`}).join('');
+function lit(i){const e=eps[i];const upto=Math.round(e.n/MAX*NB);bars.querySelectorAll('i').forEach((b,j)=>b.classList.toggle('lit',j<upto));document.querySelectorAll('.mk,.ep').forEach(x=>x.classList.toggle('on',+x.dataset.i===i))}
+document.querySelectorAll('.mk,.ep').forEach(x=>{x.addEventListener('mouseenter',()=>lit(+x.dataset.i));x.addEventListener('click',()=>lit(+x.dataset.i))});
+// extra milestone list (734/851/924/1420/1520) as small text
+const extra=document.createElement('p');extra.className='ep-note rv';extra.style.marginTop='22px';extra.innerHTML='其他里程碑：第 728 集換錄音平台；第 734 集上架 Apple Podcasts；第 735 集加上片頭片尾；第 851 集終於接受自己「Podcaster」的身分；第 924 集學會把長訪談拆成分集；第 1420 集用 Gemini 做短影音；第 1520 集起推出「寫寫短講」。';cards.after(extra);
+// books
+const B=[['有技巧的努力，回報翻倍','幸福文化'],['朋友與敵人','時報出版'],['時間是良藥','高寶書版'],['天職地圖','皇冠／平安'],['30歲之後，才是你大腦的全盛期','皇冠／平安'],['看不到的小東西','小木馬'],['秒回表達力','幸福文化'],['門外有一頭獅子','小木馬'],['你的心，今天還安好嗎？','遠流'],['主控力','皇冠／平安'],['創勝心態','皇冠／平安'],['騎驢少年','遠流'],['決策的藝術','遠流'],['黃色小鴨躲颱風','小木馬'],['正念奇蹟手札','三民書局'],['什麼是真正的堅強？','幸福文化'],['一切都會好轉的','時報出版'],['最佳狀態','時報出版'],['解局思考','皇冠／平安'],['底氣','皇冠／平安'],['零內耗溝通術','遠流'],['大谷翔平：武士初心','其他'],['富足','高寶書版'],['原子思考','皇冠／平安'],['先秦諸子戀愛大師班','三民書局'],['60歲使用說明書','遠流'],['深度學習力','時報出版'],['轉型地圖','遠流'],['習慣致勝','幸福文化'],['為什麼要道歉','遠流'],['一位思考','皇冠／平安'],['權變','皇冠／平安'],['深度關係','幸福文化'],['突圍思考','天下文化'],['卡住你的不是人生，是選擇','天下文化'],['隱性潛能','皇冠／平安'],['這一生值得好好活','天下文化'],['大腦開竅手冊','天下文化'],['超爆蘋果橘子經濟學','時報出版'],['認知破局','時報出版'],['把自己重養一遍','時報出版'],['如何在黑暗房間找一隻黑貓','其他'],['晶片、能源、巧克力','其他'],['勇者可以受委屈，但是你無法反駁我的邏輯','三民書局'],['史坎德：獨角獸竊盜者','三民書局'],['聽你的','時報出版'],['你在暗中守護我','遠流'],['首先你要快樂，其次都是其次','幸福文化']];
+const pubs=['全部','皇冠／平安','幸福文化','遠流','時報出版','天下文化','三民書局','小木馬','高寶書版','其他'];
+const pal=['#25496b','#c4472d','#3c6e5a','#b8892f','#6b3d5c','#2f5f7d','#8a4b2c','#46586b','#7a6a2e','#9b3b3b'];
+const shelf=$('#shelf');
+shelf.innerHTML=B.map((b,i)=>{const h=220+((i*37)%45);return `<div class="spine" data-p="${b[1]}" title="${b[0]}（${b[1]}）" style="background:${pal[(pubs.indexOf(b[1])+i)%pal.length]};height:${h}px">${b[0].length>11?b[0].slice(0,11)+'…':b[0]}</div>`}).join('')+'<div class="shelf-base"></div>';
+const chips=$('#chips');chips.innerHTML=pubs.map((p,i)=>`<button class="chip${i?'':' on'}" data-p="${p}">${p}</button>`).join('')+'<button class="btn share" id="shareBooks">分享這面書牆</button>';
+let expanded=false;const mb=$('#moreBooks');mb.addEventListener('click',()=>{expanded=true;filt(cur)});let cur='全部';
+function filt(p){cur=p;let c=0;const mob=innerWidth<=560;shelf.querySelectorAll('.spine').forEach(s=>{const ok=p==='全部'||s.dataset.p===p;s.classList.toggle('hide',!ok);if(ok)c++;s.classList.toggle('fold',ok&&mob&&!expanded&&c>15)});mb.style.display=(mob&&!expanded&&c>15)?'inline-flex':'none';$('#bcount').textContent=c;chips.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x.dataset.p===p))}
+chips.querySelectorAll('.chip').forEach(x=>x.addEventListener('click',()=>filt(x.dataset.p)));filt('全部');
+// stops
+const S=[['2','台北','台北國際書展・天下雜誌出版社「寫寫同樂會」',1],['3','彰化','好朋友見面會'],['3','高雄','hpx 分享會'],['4','台南','政大書城說書'],['6','台中','創作者交流會'],['9','台南','繼續前進同樂會（與《冠冠陪你安心聊》，9/6 不不 Tainan）'],['?','高雄','城市書展・奈米沙龍分享（月份待確認）'],['11','台北','時報本鋪：從文字到聲音的旅程',1]];
+$('#stops').innerHTML=S.map(s=>`<div class="stop rv${s[3]?' hl':''}"><div class="m">${s[0]==='?'?'<small style="margin:0">月份待確認</small>':s[0]+'<small>月</small>'}</div><span class="city">${s[1]}</span><p>${s[2]}</p></div>`).join('');
+// media
+const M=[['vocus・雞蛋哥的閱讀宇宙','參加台北國際書展，天下雜誌出版社為「寫寫文字」辦的同樂會心得','2026/02/04','https://vocus.cc/article/6982a43efd89780001299acf'],
+['Apple Podcasts・冠冠陪你安心聊','《寫寫跟你說》不到兩年達成 1000 集的心境！為何意外變成「道歉大會」？','2026/07/16','https://podcasts.apple.com/tw/podcast/%E5%AF%AB%E5%AF%AB%E8%B7%9F%E4%BD%A0%E8%AA%AA-%E4%B8%8D%E5%88%B0%E5%85%A9%E5%B9%B4%E9%81%94%E6%88%90-1000-%E9%9B%86%E7%9A%84%E5%BF%83%E5%A2%83-%E7%82%BA%E4%BD%95%E6%84%8F%E5%A4%96%E8%AE%8A%E6%88%90-%E9%81%93%E6%AD%89%E5%A4%A7%E6%9C%83/id1836952942?i=1000777054520'],
+['YouTube・薇醺訪客室','走過 1,200 集更明白：真正好的訪談，是像朋友一樣閒話家常','2026','https://www.youtube.com/watch?v=YXLs_rA02es'],
+['Apple Podcasts・聊關係思狗意 Sugoi','EP52 愛狗人 vs 不養寵物者的跨界對談 feat.寫寫跟你說','2026','https://podcasts.apple.com/us/podcast/%E8%81%8A%E9%97%9C%E4%BF%82%E6%80%9D%E7%8B%97%E6%84%8F-sugoi/id1843420071'],
+['ACCUPASS','寫寫跟你說 × 冠冠陪你安心聊｜繼續前進同樂會','2026/09/06','https://www.accupass.com/event/2607200117321666072460'],
+['Facebook・寫寫文字','受 Tera 老師邀請線上分享：Podcast 新手必學，超低成本持續輸出','2026/09/23','https://www.facebook.com/reel/2499641320561157/'],
+['Dcard 書籍板','參加台北國際書展，天下雜誌集團辦的「寫寫文字」同樂會活動','2026/02','https://www.dcard.tw/f/book/p/260805863'],
+['博客來會員書評','「寫寫讀書」系列：我是地下鐵、心的散步……','2026','https://www.books.com.tw/products/0011040436?sloc=main']];
+$('#media').innerHTML=M.map(m=>`<a class="md rv" href="${m[3]}" target="_blank" rel="noopener"><span class="src">${m[0]}</span><h3>${m[1]}</h3><span class="dt">${m[2]}</span></a>`).join('');
+// count up
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;io.unobserve(el);const to=+el.dataset.count;const from=to>1900&&to<2100?1990:0;const t0=performance.now();const D=1400;(function f(t){const p=Math.min(1,(t-t0)/D);const v=Math.round(from+(to-from)*(1-Math.pow(1-p,3)));el.textContent=to>1900&&to<2100?v:v.toLocaleString('en-US');if(p<1)requestAnimationFrame(f)})(t0)}),{threshold:.5});
+document.querySelectorAll('[data-count]').forEach(e=>io.observe(e));
+// reveal
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(e=>ro.observe(e));
+// hero open
+requestAnimationFrame(()=>setTimeout(()=>$('.hero').classList.add('go'),120));
+// nav
+const nav=$('#topnav');const links=[...document.querySelectorAll('#navlinks a')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+addEventListener('scroll',()=>{nav.classList.toggle('show',scrollY>innerHeight*.6);let cur=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.4)cur=i});links.forEach((a,i)=>a.classList.toggle('on',i===cur));if(cur>=0){const a=links[cur];const p=a.parentElement;const L=a.offsetLeft-p.offsetLeft;if(L<p.scrollLeft||L+a.offsetWidth>p.scrollLeft+p.clientWidth)p.scrollLeft=L-12}},{passive:true});
+// share
+function share(hash){const url=location.href.split('#')[0]+(hash||'');if(navigator.share){navigator.share({title:document.title,url}).catch(()=>{})}else if(navigator.clipboard){navigator.clipboard.writeText(url).then(()=>{const t=$('#toast');t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800)})}}
+$('#shareBooks').addEventListener('click',()=>share('#books'));$('#shareTop').addEventListener('click',()=>share(''));
+})();
+</script>
+</body>
+</html>
